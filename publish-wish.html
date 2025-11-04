@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>发布心愿 - 心愿祝福平台</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .nav-active { color: #ec135b; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- 顶部标题 -->
+    <div class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="max-w-md mx-auto px-4 py-4">
+            <h1 class="text-xl font-bold text-center">发布你的心愿吧</h1>
+        </div>
+    </div>
+
+    <!-- 发布表单 -->
+    <div class="max-w-md mx-auto pb-20">
+        <div class="bg-white mx-4 my-4 rounded-lg shadow-sm p-4">
+            <!-- 祝福内容 -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">填写祝福内容</label>
+                <textarea 
+                    placeholder="请输入你的心愿内容..." 
+                    class="w-full h-32 px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-200 focus:border-pink-300"
+                ></textarea>
+            </div>
+
+            <!-- 祝福形式 -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">选择祝福形式</label>
+                <div class="grid grid-cols-3 gap-2">
+                    <button class="px-3 py-2 bg-pink-100 text-pink-600 rounded-lg text-sm font-medium">文字</button>
+                    <button class="px-3 py-2 bg-gray-100 text-gray-600 rounded-lg text-sm font-medium">语音</button>
+                    <button class="px-3 py-2 bg-gray-100 text-gray-600 rounded-lg text-sm font-medium">图片</button>
+                    <button class="px-3 py-2 bg-gray-100 text-gray-600 rounded-lg text-sm font-medium">视频</button>
+                    <button class="px-3 py-2 bg-gray-100 text-gray-600 rounded-lg text-sm font-medium">才艺</button>
+                    <button class="px-3 py-2 bg-gray-100 text-gray-600 rounded-lg text-sm font-medium">现场连线</button>
+                </div>
+            </div>
+
+            <!-- 设置对象 -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">设置对象</label>
+                <select class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-200 focus:border-pink-300">
+                    <option value="public">公开（匹配接单者）</option>
+                    <option value="creator">指定创作者</option>
+                    <option value="friend">指定好友</option>
+                </select>
+            </div>
+
+            <!-- 截止时间 -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">截止时间</label>
+                <input 
+                    type="datetime-local" 
+                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-200 focus:border-pink-300"
+                >
+            </div>
+
+            <!-- 优先级 -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">优先级</label>
+                <div class="flex space-x-4">
+                    <label class="flex items-center">
+                        <input type="radio" name="priority" value="normal" class="mr-2" checked>
+                        <span>普通</span>
+                    </label>
+                    <label class="flex items-center">
+                        <input type="radio" name="priority" value="urgent" class="mr-2">
+                        <span>加急（+50%）</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- 预算 -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">设置预算</label>
+                <div class="flex items-center">
+                    <span class="mr-2">¥</span>
+                    <input 
+                        type="number" 
+                        placeholder="50" 
+                        class="flex-1 px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-200 focus:border-pink-300"
+                    >
+                </div>
+                <div class="text-xs text-gray-500 mt-1">平台建议价：¥30-200</div>
+            </div>
+
+            <!-- 支付方式 -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">支付方式</label>
+                <div class="space-y-2">
+                    <label class="flex items-center p-3 border border-gray-300 rounded-lg">
+                        <input type="radio" name="payment" value="wechat" class="mr-3" checked>
+                        <span class="text-green-600">微信支付</span>
+                    </label>
+                    <label class="flex items-center p-3 border border-gray-300 rounded-lg">
+                        <input type="radio" name="payment" value="alipay" class="mr-3">
+                        <span class="text-blue-600">支付宝</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- 隐私设置 -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">隐私设置</label>
+                <div class="space-y-2">
+                    <label class="flex items-center">
+                        <input type="checkbox" class="mr-2">
+                        <span class="text-sm">匿名展示</span>
+                    </label>
+                    <label class="flex items-center">
+                        <input type="checkbox" class="mr-2">
+                        <span class="text-sm">仅接单者可见</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- 附件上传 -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">参考素材/示例文案</label>
+                <div class="border-2 border-dashed border-gray-300 rounded-lg p-4 text-center">
+                    <span class="text-gray-400">点击上传参考文件</span>
+                    <input type="file" class="hidden">
+                </div>
+            </div>
+        </div>
+
+        <!-- 操作按钮 -->
+        <div class="mx-4 space-y-3">
+            <button class="w-full bg-pink-500 text-white py-3 rounded-lg font-bold text-sm shadow-md hover:bg-pink-600 transition-colors">
+                确认发布
+            </button>
+            <button class="w-full bg-gray-200 text-gray-700 py-3 rounded-lg font-bold text-sm hover:bg-gray-300 transition-colors">
+                保存草稿
+            </button>
+            <button class="w-full border border-gray-300 text-gray-600 py-3 rounded-lg font-bold text-sm hover:bg-gray-50 transition-colors">
+                取消
+            </button>
+        </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t shadow-lg">
+        <div class="max-w-md mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">🏠</span>
+                    <span class="text-xs mt-1">首页</span>
+                </a>
+                <a href="events.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">🎪</span>
+                    <span class="text-xs mt-1">活动</span>
+                </a>
+                <a href="mystery-box.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">🎁</span>
+                    <span class="text-xs mt-1">盲盒</span>
+                </a>
+                <a href="orders.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">📋</span>
+                    <span class="text-xs mt-1">接单</span>
+                </a>
+                <a href="profile.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">👤</span>
+                    <span class="text-xs mt-1">我的</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

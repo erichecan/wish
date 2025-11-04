@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>活动 - 心愿祝福平台</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .nav-active { color: #ec135b; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- 顶部标题 -->
+    <div class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="max-w-md mx-auto px-4 py-4">
+            <h1 class="text-xl font-bold text-center">活动</h1>
+        </div>
+    </div>
+
+    <!-- 活动列表 -->
+    <div class="max-w-md mx-auto pb-20">
+        <!-- 今日温暖榜 -->
+        <div class="bg-white rounded-lg shadow-sm mx-4 my-3 p-4">
+            <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-orange-400 to-orange-600 rounded-full flex items-center justify-center text-white text-lg font-bold">
+                    暖
+                </div>
+                <div class="ml-3">
+                    <div class="font-bold">今日温暖榜</div>
+                    <div class="text-xs text-gray-500">每日更新 • 按贡献值排行</div>
+                </div>
+            </div>
+            
+            <div class="space-y-2">
+                <div class="flex items-center justify-between p-2 bg-orange-50 rounded">
+                    <div class="flex items-center">
+                        <span class="w-6 h-6 bg-orange-500 text-white rounded-full flex items-center justify-center text-xs mr-2">1</span>
+                        <span class="font-medium">一朵</span>
+                    </div>
+                    <span class="text-orange-600 font-bold">128 贡献值</span>
+                </div>
+                
+                <div class="flex items-center justify-between p-2">
+                    <div class="flex items-center">
+                        <span class="w-6 h-6 bg-gray-400 text-white rounded-full flex items-center justify-center text-xs mr-2">2</span>
+                        <span class="font-medium">星星</span>
+                    </div>
+                    <span class="text-gray-600">89 贡献值</span>
+                </div>
+                
+                <div class="flex items-center justify-between p-2">
+                    <div class="flex items-center">
+                        <span class="w-6 h-6 bg-yellow-600 text-white rounded-full flex items-center justify-center text-xs mr-2">3</span>
+                        <span class="font-medium">阳光</span>
+                    </div>
+                    <span class="text-gray-600">76 贡献值</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- idol铁粉排名 -->
+        <div class="bg-white rounded-lg shadow-sm mx-4 my-3 p-4">
+            <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-purple-400 to-purple-600 rounded-full flex items-center justify-center text-white text-lg font-bold">
+                    ID
+                </div>
+                <div class="ml-3">
+                    <div class="font-bold">idol铁粉排名</div>
+                    <div class="text-xs text-gray-500">绑定话题/应援活动</div>
+                </div>
+            </div>
+            
+            <div class="text-sm text-gray-600 mb-3">
+                为你喜欢的idol打call，参与应援活动赢取专属奖励
+            </div>
+            
+            <button class="w-full bg-purple-500 text-white py-2 rounded-lg text-sm">
+                查看详情
+            </button>
+        </div>
+
+        <!-- 公益活动 -->
+        <div class="bg-white rounded-lg shadow-sm mx-4 my-3 p-4">
+            <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-green-400 to-green-600 rounded-full flex items-center justify-center text-white text-lg font-bold">
+                    公
+                </div>
+                <div class="ml-3">
+                    <div class="font-bold">公益：你祝福，我捐钱</div>
+                    <div class="text-xs text-gray-500">每完成一单，平台捐赠1元</div>
+                </div>
+            </div>
+            
+            <div class="bg-green-50 p-3 rounded-lg mb-3">
+                <div class="flex justify-between text-sm mb-2">
+                    <span>本月已捐赠</span>
+                    <span class="font-bold text-green-600">¥2,568</span>
+                </div>
+                <div class="w-full bg-green-200 rounded-full h-2">
+                    <div class="bg-green-500 h-2 rounded-full" style="width: 85%"></div>
+                </div>
+                <div class="text-xs text-green-600 mt-1">目标: ¥3,000</div>
+            </div>
+            
+            <div class="text-sm text-gray-600 mb-3">
+                你的每一次祝福都在为公益事业贡献力量
+            </div>
+            
+            <button class="w-full bg-green-500 text-white py-2 rounded-lg text-sm">
+                参与公益
+            </button>
+        </div>
+
+        <!-- 企业排名 -->
+        <div class="bg-white rounded-lg shadow-sm mx-4 my-3 p-4">
+            <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-white text-lg font-bold">
+                    企
+                </div>
+                <div class="ml-3">
+                    <div class="font-bold">企业排名</div>
+                    <div class="text-xs text-gray-500">企业号参与的心愿或赞助</div>
+                </div>
+            </div>
+            
+            <div class="text-sm text-gray-600 mb-3">
+                企业社会责任展示，参与公益心愿实现
+            </div>
+            
+            <button class="w-full bg-blue-500 text-white py-2 rounded-lg text-sm">
+                查看企业榜
+            </button>
+        </div>
+
+        <!-- 最新心愿活动 -->
+        <div class="bg-white rounded-lg shadow-sm mx-4 my-3 p-4">
+            <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-pink-400 to-pink-600 rounded-full flex items-center justify-center text-white text-lg font-bold">
+                    新
+                </div>
+                <div class="ml-3">
+                    <div class="font-bold">最新心愿活动</div>
+                    <div class="text-xs text-gray-500">热门活动实时更新</div>
+                </div>
+            </div>
+            
+            <div class="space-y-2">
+                <div class="p-2 bg-pink-50 rounded">
+                    <div class="font-medium text-sm">母亲节特别活动</div>
+                    <div class="text-xs text-gray-500">为妈妈收集祝福，赢取精美礼品</div>
+                </div>
+                
+                <div class="p-2">
+                    <div class="font-medium text-sm">毕业季祝福征集</div>
+                    <div class="text-xs text-gray-500">为毕业生送上美好祝愿</div>
+                </div>
+                
+                <div class="p-2">
+                    <div class="font-medium text-sm">七夕情人节活动</div>
+                    <div class="text-xs text-gray-500">浪漫祝福，甜蜜加倍</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t shadow-lg">
+        <div class="max-w-md mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">🏠</span>
+                    <span class="text-xs mt-1">首页</span>
+                </a>
+                <a href="events.html" class="flex flex-col items-center text-pink-500">
+                    <span class="text-lg">🎪</span>
+                    <span class="text-xs mt-1">活动</span>
+                </a>
+                <a href="mystery-box.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">🎁</span>
+                    <span class="text-xs mt-1">盲盒</span>
+                </a>
+                <a href="orders.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">📋</span>
+                    <span class="text-xs mt-1">接单</span>
+                </a>
+                <a href="profile.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">👤</span>
+                    <span class="text-xs mt-1">我的</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

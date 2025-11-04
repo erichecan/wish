@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心愿祝福平台 - 首页</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .nav-active { color: #ec135b; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- 顶部搜索栏 -->
+    <div class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="max-w-md mx-auto px-4 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex-1 relative">
+                    <input type="text" placeholder="搜索相关心愿" class="w-full bg-gray-100 rounded-full px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-pink-200">
+                    <span class="absolute right-3 top-2 text-gray-400">🔍</span>
+                </div>
+                <div class="ml-4 w-8 h-8 bg-gradient-to-r from-pink-400 to-pink-600 rounded-full flex items-center justify-center text-white text-sm font-bold">
+                    一
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 分类导航 -->
+    <div class="bg-white px-4 py-3 border-b">
+        <div class="max-w-md mx-auto">
+            <div class="flex space-x-4 overflow-x-auto text-sm">
+                <button class="px-3 py-1 bg-pink-500 text-white rounded-full whitespace-nowrap">收集祝福</button>
+                <button class="px-3 py-1 bg-gray-100 text-gray-600 rounded-full whitespace-nowrap">表白道歉</button>
+                <button class="px-3 py-1 bg-gray-100 text-gray-600 rounded-full whitespace-nowrap">感人瞬间</button>
+                <button class="px-3 py-1 bg-gray-100 text-gray-600 rounded-full whitespace-nowrap">为idol打call</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 心愿卡片流 -->
+    <div class="max-w-md mx-auto pb-20">
+        <!-- 心愿卡片 1 -->
+        <div class="bg-white rounded-lg shadow-sm mx-4 my-3 p-4">
+            <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-white font-bold">
+                    朵
+                </div>
+                <div class="ml-3">
+                    <div class="font-medium">一朵</div>
+                    <div class="text-xs text-gray-500">2小时前</div>
+                </div>
+            </div>
+            
+            <div class="text-gray-800 mb-3">
+                今天是我朋友的生日，可以对她说一句：你要永远开心吗
+            </div>
+            
+            <div class="flex items-center justify-between text-xs text-gray-500 mb-3">
+                <div class="flex items-center space-x-4">
+                    <span>预算: ¥50</span>
+                    <span>剩余: 3天</span>
+                    <span class="bg-pink-100 text-pink-600 px-2 py-1 rounded">文字</span>
+                </div>
+                <span>已接单: 12</span>
+            </div>
+            
+            <div class="flex items-center justify-between pt-3 border-t">
+                <div class="flex space-x-6 text-gray-400">
+                    <button class="flex items-center space-x-1">
+                        <span>❤️</span>
+                        <span>128</span>
+                    </button>
+                    <button class="flex items-center space-x-1">
+                        <span>🔄</span>
+                        <span>45</span>
+                    </button>
+                    <button class="flex items-center space-x-1">
+                        <span>⭐</span>
+                        <span>23</span>
+                    </button>
+                </div>
+                <button class="bg-pink-500 text-white px-4 py-1 rounded-full text-sm">
+                    去接单
+                </button>
+            </div>
+        </div>
+
+        <!-- 心愿卡片 2 -->
+        <div class="bg-white rounded-lg shadow-sm mx-4 my-3 p-4">
+            <div class="flex items-center mb-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-green-400 to-green-600 rounded-full flex items-center justify-center text-white font-bold">
+                    星
+                </div>
+                <div class="ml-3">
+                    <div class="font-medium">星星</div>
+                    <div class="text-xs text-gray-500">5小时前</div>
+                </div>
+            </div>
+            
+            <div class="text-gray-800 mb-3">
+                想为妈妈收集100条语音祝福，祝她生日快乐！
+            </div>
+            
+            <div class="flex items-center justify-between text-xs text-gray-500 mb-3">
+                <div class="flex items-center space-x-4">
+                    <span>预算: ¥200</span>
+                    <span>剩余: 7天</span>
+                    <span class="bg-blue-100 text-blue-600 px-2 py-1 rounded">语音</span>
+                </div>
+                <span>已接单: 8</span>
+            </div>
+            
+            <div class="flex items-center justify-between pt-3 border-t">
+                <div class="flex space-x-6 text-gray-400">
+                    <button class="flex items-center space-x-1">
+                        <span>❤️</span>
+                        <span>89</span>
+                    </button>
+                    <button class="flex items-center space-x-1">
+                        <span>🔄</span>
+                        <span>32</span>
+                    </button>
+                    <button class="flex items-center space-x-1">
+                        <span>⭐</span>
+                        <span>15</span>
+                    </button>
+                </div>
+                <button class="bg-pink-500 text-white px-4 py-1 rounded-full text-sm">
+                    去接单
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t shadow-lg">
+        <div class="max-w-md mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex flex-col items-center text-pink-500">
+                    <span class="text-lg">🏠</span>
+                    <span class="text-xs mt-1">首页</span>
+                </a>
+                <a href="events.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">🎪</span>
+                    <span class="text-xs mt-1">活动</span>
+                </a>
+                <a href="mystery-box.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">🎁</span>
+                    <span class="text-xs mt-1">盲盒</span>
+                </a>
+                <a href="orders.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">📋</span>
+                    <span class="text-xs mt-1">接单</span>
+                </a>
+                <a href="profile.html" class="flex flex-col items-center text-gray-400">
+                    <span class="text-lg">👤</span>
+                    <span class="text-xs mt-1">我的</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 发布按钮 -->
+    <div class="fixed bottom-20 right-4">
+        <a href="publish-wish.html" class="w-14 h-14 bg-gradient-to-r from-pink-500 to-pink-600 rounded-full shadow-lg flex items-center justify-center text-white text-2xl font-bold">
+            +
+        </a>
+    </div>
+</body>
+</html>
